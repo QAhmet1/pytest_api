@@ -1,0 +1,4 @@
+2026-12-03 06:16:30,396 - API_Test_Framework - INFO - Deleting post 1 ...
+2026-12-03 06:16:30,396 - API_Test_Framework - INFO - Sending DELETE request to: https://jsonplaceholder.typicode.com/posts/1
+2026-12-03 06:16:30,496 - API_Test_Framework - INFO - Response Status Code: 200
+2026-12-03 06:16:30,497 - API_Test_Framework - INFO - Deleted post 1 successfully.
