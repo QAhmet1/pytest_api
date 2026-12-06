@@ -1,2 +1,0 @@
-2026-12-05 15:14:17,601 - API_Test_Framework - INFO - Sending PUT request to: https://jsonplaceholder.typicode.com/posts/1
-2026-12-05 15:14:17,620 - API_Test_Framework - INFO - Response Status Code: 200
