@@ -1,2 +1,0 @@
-2026-12-10 21:58:16,872 - API_Test_Framework - INFO - Sending POST request to: https://jsonplaceholder.typicode.com/comments
-2026-12-10 21:58:16,954 - API_Test_Framework - INFO - Response Status Code: 201
