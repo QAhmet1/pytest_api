@@ -1,2 +1,0 @@
-2026-12-13 20:55:52,806 - API_Test_Framework - INFO - Sending POST request to: https://jsonplaceholder.typicode.com/todos
-2026-12-13 20:55:52,892 - API_Test_Framework - INFO - Response Status Code: 201
