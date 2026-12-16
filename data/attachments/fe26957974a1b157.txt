@@ -1,3 +1,0 @@
-2026-12-15 00:36:28,351 - API_Test_Framework - INFO - Verify the content of specific posts using data-driven approach.
-2026-12-15 00:36:28,351 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/posts/2
-2026-12-15 00:36:28,377 - API_Test_Framework - INFO - Response Status Code: 200
