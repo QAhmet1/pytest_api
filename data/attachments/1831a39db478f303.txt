@@ -1,0 +1,2 @@
+2026-12-16 16:42:59,143 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/users/3
+2026-12-16 16:42:59,168 - API_Test_Framework - INFO - Response Status Code: 200
