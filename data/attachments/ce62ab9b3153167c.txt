@@ -1,0 +1,2 @@
+2026-12-21 14:17:07,572 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/photos/2
+2026-12-21 14:17:07,641 - API_Test_Framework - INFO - Response Status Code: 200
