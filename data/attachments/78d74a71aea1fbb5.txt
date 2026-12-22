@@ -1,2 +1,0 @@
-2026-12-21 14:17:07,212 - API_Test_Framework - INFO - Sending PATCH request to: https://jsonplaceholder.typicode.com/comments/1
-2026-12-21 14:17:07,272 - API_Test_Framework - INFO - Response Status Code: 200

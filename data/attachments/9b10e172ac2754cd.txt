@@ -1,0 +1,5 @@
+2026-12-22 13:30:46,680 - API_Test_Framework - INFO - Verify that requesting a non-existent post returns 404.
+2026-12-22 13:30:46,680 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/posts/999
+2026-12-22 13:30:46,788 - API_Test_Framework - INFO - Response Status Code: 404
+2026-12-22 13:30:46,789 - API_Test_Framework - ERROR - Request failed with body: {}
+2026-12-22 13:30:46,789 - API_Test_Framework - INFO - Correctly received 404 for invalid post ID.
