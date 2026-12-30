@@ -1,0 +1,4 @@
+2026-12-30 13:41:37,406 - API_Test_Framework - INFO - Filtering albums for user: 1
+2026-12-30 13:41:37,406 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/albums?userId=1
+2026-12-30 13:41:37,423 - API_Test_Framework - INFO - Response Status Code: 200
+2026-12-30 13:41:37,424 - API_Test_Framework - INFO - Successfully verified 10 albums for user 1

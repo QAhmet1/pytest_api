@@ -1,2 +1,0 @@
-2026-12-29 14:34:58,725 - API_Test_Framework - INFO - Sending POST request to: https://jsonplaceholder.typicode.com/albums
-2026-12-29 14:34:58,769 - API_Test_Framework - INFO - Response Status Code: 201
