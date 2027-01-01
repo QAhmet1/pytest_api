@@ -1,0 +1,2 @@
+2027-01-01 14:31:33,056 - API_Test_Framework - INFO - Sending GET request to: https://jsonplaceholder.typicode.com/todos
+2027-01-01 14:31:33,088 - API_Test_Framework - INFO - Response Status Code: 200
