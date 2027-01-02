@@ -1,3 +1,0 @@
-2027-01-01 14:31:31,379 - API_Test_Framework - INFO - Sending DELETE request to: https://jsonplaceholder.typicode.com/comments/1
-2027-01-01 14:31:31,477 - API_Test_Framework - INFO - Response Status Code: 200
-2027-01-01 14:31:31,477 - API_Test_Framework - INFO - Comment 1 deleted successfully.
